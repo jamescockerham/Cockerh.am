@@ -42,9 +42,23 @@ th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--mu
 .demo-banner p{margin:0;max-width:46rem;margin-inline:auto}
 .demo-banner strong{font-family:var(--serif);font-weight:600}
 @media (prefers-color-scheme:dark){.demo-banner{background:#e2a06b;color:#1d1916}}
-.products,.recipes,.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0 1.5rem}
-.product,.recipe,.plot{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem 1.05rem}
-.product p,.recipe p,.plot p{margin:.35rem 0}
+.products,.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0 1.5rem}
+.recipes{display:grid;grid-template-columns:1fr;gap:.85rem;margin:1rem 0 1.5rem}
+.product,.plot{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem 1.05rem}
+.product p,.plot p{margin:.35rem 0}
+.recipe{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:0}
+.recipe summary{display:grid;gap:.2rem;cursor:pointer;list-style:none;padding:1rem 1.1rem}
+.recipe summary::-webkit-details-marker{display:none}
+.recipe summary::after{content:"Show recipe";justify-self:start;margin-top:.35rem;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:650}
+.recipe[open] summary::after{content:"Hide recipe"}
+.recipe-title{font-family:var(--serif);font-weight:600;font-size:1.2rem;line-height:1.3;color:var(--ink)}
+.recipe-line,.recipe-meta{color:var(--muted)}
+.recipe-meta{font-size:.92rem}
+.recipe-body{padding:.2rem 1.1rem 1.1rem;border-top:1px solid var(--line)}
+.recipe-body h3{margin:1rem 0 .35rem}
+.recipe-body ul,.recipe-body ol{margin:.2rem 0 .4rem;padding-left:1.25rem}
+.recipe-body li{margin:.28rem 0}
+.cook-only{color:var(--green);font-weight:650}
 .availability{font-size:.82rem;line-height:1.4;color:var(--muted);margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line)}
 .product.not-offered{border-style:dashed}
 .not-offered-label{margin:0 0 .35rem;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
