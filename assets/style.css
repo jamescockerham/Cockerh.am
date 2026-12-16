@@ -46,11 +46,16 @@ th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--mu
 .product,.recipe,.plot{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem 1.05rem}
 .product p,.recipe p,.plot p{margin:.35rem 0}
 .availability{font-size:.82rem;line-height:1.4;color:var(--muted);margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line)}
+.product.not-offered{border-style:dashed}
+.not-offered-label{margin:0 0 .35rem;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
+.grow-table table{min-width:760px}
+.grow-table tbody th{text-transform:none;letter-spacing:0;font-size:.92rem;font-weight:650;color:var(--ink);background:transparent}
 .allergen{font-size:.85rem;color:var(--accent);font-weight:650}
 .placeholder{border:1px dashed var(--green);border-radius:8px;padding:.75rem .9rem;margin-top:.75rem}
 .ph-label{margin:0 0 .2rem;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--green);font-weight:750}
 .placeholder p:last-child{margin:0;color:var(--muted)}
 .legal{font-size:.9rem}
+.table-note{color:var(--muted);font-size:.9rem;margin:-.2rem 0 1.2rem}
 .site-footer{border-top:3px double var(--line);color:var(--muted);font-size:.9rem;padding:1.4rem 0 2rem}
 .site-footer p{margin:.3rem 0}
 @media (max-width:640px){
